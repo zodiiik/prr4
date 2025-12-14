@@ -1,0 +1,47 @@
+/* General styles */
+body {
+    max-width: 80em;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Header */
+header {
+    padding: 20px 0;
+}
+
+/* Sections */
+section {
+    margin: 40px 0;
+}
+
+/* Our Specialties */
+.our-specialties .card {
+    padding: 20px;
+    border: 1px solid #8E8E8E;
+    border-radius: 20px;
+}
+
+/* In Numbers */
+.in-numbers .card {
+    padding: 10px;
+    border-left: 1px solid #FF3A3A;
+}
+
+/* Reviews */
+.reviews .card {
+    padding: 20px;
+    border: 1px solid #8E8E8E;
+    border-radius: 20px;
+}
+
+/* News */
+.news .card {
+    padding: 10px;
+    border-left: 1px solid #FF3A3A;
+}
+
+/* Footer */
+footer {
+    padding: 40px 0;
+}
